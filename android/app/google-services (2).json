@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211020829687",
+    "project_id": "smart-shop-b7606",
+    "storage_bucket": "smart-shop-b7606.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211020829687:android:e8cb794b84c5d017dc54f2",
+        "android_client_info": {
+          "package_name": "com.ecomerce.mshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbjXois8-F_Wd4oYwXvFLRBZdyn86g4vk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
